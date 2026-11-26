@@ -1,6 +1,6 @@
 ---@type vim.lsp.Config
 local config = {
-  cmd = { "esbonio" },
+  cmd = { "uv", "tool", "run", "esbonio", "server" },
   filetypes = { "rst" },
   root_markers = { ".git" },
 }
@@ -14,7 +14,7 @@ if not vim.fn.executable("esbonio") then
     "install",
     "esbonio",
     "--python",
-    "3.13",
+    "3.14",
     "--with",
     "sphinx",
     "--with",
