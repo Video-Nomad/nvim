@@ -11,7 +11,7 @@ function M.load_highlights(color_table)
       if illuminate then
         illuminate.pause()
       end
-      vim.highlight.on_yank({
+      vim.hl.hl_op({
         higroup = "YankColor",
       })
       if illuminate then
@@ -94,8 +94,7 @@ function M.load_highlights(color_table)
   vim.api.nvim_set_hl(0, "IndentLineCurrent", { fg = color_table.indent_blankline.scope })
 
   -- Gray out hidden files and folders when they are shown
-  vim.api.nvim_set_hl(0, "NvimTreeHiddenFile", { link = "Comment" })
-  vim.api.nvim_set_hl(0, "NvimTreeHiddenFolder", { link = "Comment" })
+  vim.api.nvim_set_hl(0, "NeoTreeDotfile", { link = "Comment" })
 
   vim.api.nvim_set_hl(
     0,

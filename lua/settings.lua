@@ -27,7 +27,7 @@ vim.o.shellxquote = ""
 vim.o.shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command "
 vim.o.shellquote = ""
 vim.o.shellpipe = "| Out-File -Encoding utf8 %s"
-vim.o.shellredir = "| Out-File -Encoding utf88 %s"
+vim.o.shellredir = "| Out-File -Encoding utf8 %s"
 
 -- Set colors and cursor
 vim.o.termguicolors = true

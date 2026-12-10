@@ -20,7 +20,7 @@ M.config = function()
     filetypes_denylist = {
       "dirvish",
       "fugitive",
-      "NvimTree",
+      "neo-tree",
     },
     -- filetypes_allowlist: filetypes to illuminate, this is overriden by filetypes_denylist
     filetypes_allowlist = {},

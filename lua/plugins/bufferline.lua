@@ -38,8 +38,8 @@ M.config = function()
       end,
       offsets = {
         {
-          filetype = "NvimTree",
-          text = "Nvim Tree",
+          filetype = "neo-tree",
+          text = "Neo Tree",
           text_align = "left",
           separator = true,
         },

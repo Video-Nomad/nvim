@@ -5,7 +5,7 @@ vim.loader.enable(true)
 
 -- Installing Lazy package manager
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
-if not vim.loop.fs_lstat(lazypath) then
+if not vim.uv.fs_lstat(lazypath) then
   vim.fn.system({
     "git",
     "clone",
@@ -38,8 +38,7 @@ local lazy_opts = {
       disabled_plugins = {
         "gzip",
         "tarPlugin",
-        "zipPlugin",
-        "tohtml",
+        "zip",
         "tutor",
         "netrwPlugin",
         "rplugin",
@@ -53,7 +52,6 @@ require("lazy").setup("plugins", lazy_opts)
 
 -- Load everything else
 require("neovide")
-require("autoread")
 require("shada_cleaner")
 require("symlink_resolver")
 require("settings")
