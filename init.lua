@@ -42,6 +42,7 @@ local lazy_opts = {
         "tutor",
         "netrwPlugin",
         "rplugin",
+        "dir",
         -- "matchit",
         -- "matchparen",
       },
